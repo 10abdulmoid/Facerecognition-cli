@@ -350,7 +350,6 @@ insightface==0.7.3      # Face recognition models
 Pillow==10.4.0          # Image processing
 matplotlib==3.9.2       # Plotting and visualization
 scikit-learn==1.5.2     # Machine learning utilities
-mxnet==1.9.1           # Deep learning framework
 albumentations==1.4.16  # Image augmentation
 tqdm==4.66.5           # Progress bars
 ```
